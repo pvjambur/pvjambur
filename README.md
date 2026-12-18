@@ -35,7 +35,7 @@
   > loading world "pvjambur" ...
   [########################################] 100%
 
-  generating terrain ............... 369 days
+  generating terrain ............... 370 days
   placing ore ...................... 615 contributions
   richest vein ..................... 2026-04-06 (37)
   longest tunnel ................... 36 day streak
