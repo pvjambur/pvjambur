@@ -1839,16 +1839,16 @@
   },
   {
    "date": "2026-12-30",
-   "count": 1,
+   "count": 4,
    "level": 1
   }
  ],
  "publicRepos": 46,
  "stars": 8,
  "followers": 10,
- "commits": 595,
- "prs": 13,
- "issues": 3,
+ "commits": 596,
+ "prs": 14,
+ "issues": 4,
  "reviews": 0,
  "top": [
   {
@@ -1857,7 +1857,7 @@
    "url": "https://github.com/pvjambur/neetcode-submissions-1p11w52v",
    "desc": "My NeetCode.io problem submissions",
    "lang": "C++",
-   "commits": 359
+   "commits": 360
   },
   {
    "name": "AdPulse",
