@@ -1594,13 +1594,13 @@
   },
   {
    "date": "2026-11-11",
-   "count": 0,
-   "level": 0
+   "count": 8,
+   "level": 2
   },
   {
    "date": "2026-11-12",
-   "count": 1,
-   "level": 1
+   "count": 5,
+   "level": 2
   },
   {
    "date": "2026-11-13",
@@ -1609,7 +1609,7 @@
   },
   {
    "date": "2026-11-14",
-   "count": 1,
+   "count": 2,
    "level": 1
   },
   {
@@ -1704,8 +1704,8 @@
   },
   {
    "date": "2026-12-03",
-   "count": 0,
-   "level": 0
+   "count": 2,
+   "level": 1
   },
   {
    "date": "2026-12-04",
@@ -1844,16 +1844,16 @@
   },
   {
    "date": "2026-12-31",
-   "count": 0,
-   "level": 0
+   "count": 3,
+   "level": 1
   }
  ],
- "publicRepos": 46,
+ "publicRepos": 47,
  "stars": 8,
  "followers": 10,
- "commits": 596,
+ "commits": 612,
  "prs": 14,
- "issues": 4,
+ "issues": 5,
  "reviews": 0,
  "top": [
   {
@@ -1905,20 +1905,20 @@
    "commits": 18
   },
   {
+   "name": "CGVR_Lab_EL",
+   "private": false,
+   "url": "https://github.com/pvjambur/CGVR_Lab_EL",
+   "desc": "",
+   "lang": "JavaScript",
+   "commits": 16
+  },
+  {
    "name": "OnFinance-Assignment-1-Submission",
    "private": false,
    "url": "https://github.com/pvjambur/OnFinance-Assignment-1-Submission",
    "desc": "Android navigation for blind people",
    "lang": "Python",
    "commits": 15
-  },
-  {
-   "name": "Thrive",
-   "private": false,
-   "url": "https://github.com/UmarYaksambi/Thrive",
-   "desc": "Thrive is a multilingual learning platform that provides students with personalized learning paths and curated open-source resources. It uses a hint-based AI tutor, conversational learning, and offline access to make quality learning simple, accessible, and effective for everyone.  ‎ ‎ ‎ © 2025 Thrive. Empowering learners worldwide 💚",
-   "lang": "TypeScript",
-   "commits": 14
   }
  ],
  "updated": "2026-12-31"
